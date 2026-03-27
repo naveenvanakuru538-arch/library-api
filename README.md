@@ -11,6 +11,9 @@
 2. Create DB: library
 3. Update credentials in application.yml
 
-4. Run
+or 
+1. Use Docker compose to prepare db and app then 
+
+Run
 
 http://localhost:8080/swagger-ui/index.html
